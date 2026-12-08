@@ -5,8 +5,9 @@
 # Exercise 1
 class Pet:
     def __init__(self, pName, pAnimal, pAge):
-        pass
-
+        self.Name = pName
+        self.Animal = pAnimal
+        self.Age = pAge
 
 # Exercise 2
 class Rectangle:
